@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Server data: never commit real screenshots, the database or the JWT secret
+server/data/
+
+# Client local config (has agent tokens)
+.watchtower/
+.watchtower-*/
+
+# Update-signing PRIVATE key: never commit, back it up elsewhere
+tools/keys/
+
+# Build artifacts
+build/
+dist/
+client/build/
+client/dist/
+installer/output/
+*.spec
+
+# Server archive made for deployment
+*.tgz
+
+# OS junk
+.DS_Store
+Thumbs.db
